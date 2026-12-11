@@ -1,6 +1,6 @@
 # bun-database-audit
 
-Agen audit skema database MySQL/MariaDB berbasis LLM. Agen memanggil sejumlah tool
+Agen audit skema database MySQL/MariaDB dan Postgres berbasis LLM. Agen memanggil sejumlah tool
 yang membaca `information_schema`, `sys`, dan variabel server, lalu menyusun laporan
 Markdown berisi temuan, bukti, dan rekomendasi.
 
