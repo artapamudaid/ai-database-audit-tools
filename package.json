@@ -1,0 +1,21 @@
+{
+  "name": "bun-database-audit",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/pg": "^8.23.1"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "mysql2": "^3.26.6",
+    "openai": "^7.72.0",
+    "pg": "^8.23.1"
+  }
+}
